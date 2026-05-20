@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+    --color-pri-col:#0f172a;
+    --color-sec-col:#152032;
+    --color-ter-col:#3b82f6;
+}
